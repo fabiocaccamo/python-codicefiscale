@@ -595,7 +595,7 @@ def is_omocode(code: str) -> bool:
     data = decode(code)
     codes = data["omocodes"]
     codes.pop(0)
-    return code in codes
+    return data["code"] in codes
 
 
 def is_valid(code: str) -> bool:

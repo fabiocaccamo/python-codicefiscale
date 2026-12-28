@@ -14,6 +14,9 @@ def omocode_test_cases():
         ("CCCFBA85DLPLNMVL", True),
         ("CCCFBA8RDLPLNMVX", True),
         ("CCCFBAURDLPLNMVU", True),
+        ("CCC FBA 85 D03 L21V E", True),
+        ("ccc-fba-85-d03-l21v-e", True),
+        ("cccfba85d03l219p", False),
     ]
 
 
